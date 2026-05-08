@@ -1,0 +1,9 @@
+tensorflow
+opencv-python
+mediapipe
+numpy
+pandas
+scikit-learn
+pillow
+imageio
+imageio-ffmpeg
